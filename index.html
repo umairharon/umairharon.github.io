@@ -13,13 +13,13 @@
 <div class="container">
 
   <!-- ================= header ================= -->
-  <div class="row" id="dhead">
+  <div id="dhead">
     <div id="dpic">
       <img src="images/UmairHaroon.png" alt="Umair Haroon">
     </div>
     <div id="ddesc">
       <h1>Umair Haroon</h1>
-      <h2 class="tagline">I turn 2D images into accurate 3D models, mostly of food 🍩</h2>
+      <div class="tagline">I turn 2D images into accurate 3D models, mostly of food 🍩</div>
       <div class="icons">
         <a class="iico" href="mailto:umairharoon3797@gmail.com" title="Email">
           <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
@@ -44,7 +44,7 @@
 
   <!-- ================= timeline ================= -->
   <div class="timeline">
-    <div class="row">
+    <div class="tl-row">
       <div class="timespan">2022 &ndash; now</div>
       <div class="ico"><div class="entry-dot"></div><div class="logo" style="background:#9b1b30">UB</div></div>
       <div class="desc">
@@ -52,7 +52,7 @@
         <span class="sub">Pre-doctoral researcher, CVUB Lab. 3D reconstruction, NeRF, SfM and point clouds for food volume estimation.</span>
       </div>
     </div>
-    <div class="row">
+    <div class="tl-row">
       <div class="timespan">2020 &ndash; 2022</div>
       <div class="ico"><div class="entry-dot"></div><div class="logo" style="background:#c8102e">SJU</div></div>
       <div class="desc">
@@ -60,7 +60,7 @@
         <span class="sub">Research assistant, Intelligent Media Lab. Action, interaction and anomaly recognition; video summarization. GPA 4.33/4.5.</span>
       </div>
     </div>
-    <div class="row">
+    <div class="tl-row">
       <div class="timespan">2017 &ndash; 2020</div>
       <div class="ico"><div class="entry-dot"></div><div class="logo" style="background:#1d6b3a">ICP</div></div>
       <div class="desc">
@@ -68,7 +68,7 @@
         <span class="sub">IoT and embedded vision on Raspberry Pi and Arduino with multiple sensors.</span>
       </div>
     </div>
-    <div class="row">
+    <div class="tl-row">
       <div class="timespan">2014 &ndash; 2018</div>
       <div class="ico"><div class="entry-dot"></div><div class="logo" style="background:#1d6b3a">ICP</div></div>
       <div class="desc">
@@ -79,7 +79,7 @@
   </div>
 
   <!-- ================= bio ================= -->
-  <div class="ctitle">Bio</div>
+  <div class="ctitle">bio</div>
   <p>
     I am an AI/ML engineer finishing my PhD in Computer Science at the
     <a href="https://www.ub.edu/web/portal/en/">University of Barcelona</a>, in the
@@ -96,50 +96,68 @@
     Our team won <b>first place</b> in the CVPR 2024 MetaFood Challenge and <b>second place</b> in the CVPR 2025 MetaFood Challenge.
   </p>
 
-  <!-- ================= highlights ================= -->
-  <div class="ctitle">Highlights</div>
+</div>
+<!-- ================= highlights (full-width band) ================= -->
+<div class="band">
+<div class="container">
+  <div class="ctitle">highlights</div>
   <div class="cards">
     <div class="card">
       <a href="VolE/"><img src="VolE/figs/VolE_Framework_v6.jpg" alt="VolE framework"></a>
-      <div class="cdesc"><a href="VolE/">VolE</a>: point-cloud framework for food 3D reconstruction and volume estimation</div>
+      <div class="cdesc"><a href="VolE/">VolE</a>: food 3D reconstruction &amp; volume estimation</div>
     </div>
     <div class="card">
       <img src="VolE/figs/MTF_dataset_7.png" alt="MetaFood 2024">
-      <div class="cdesc">🥇 1st place, CVPR 2024 MetaFood Challenge (team VolETA)</div>
+      <div class="cdesc">🥇 1st place, CVPR 2024 MetaFood Challenge</div>
     </div>
     <div class="card">
       <img src="VolE/figs/VolE_Results_Donut00.png" alt="MetaFood 2025">
-      <div class="cdesc">🥈 2nd place, CVPR 2025 MetaFood Challenge (team OneVol)</div>
+      <div class="cdesc">🥈 2nd place, CVPR 2025 MetaFood Challenge</div>
+    </div>
+    <div class="card">
+      <a href="https://github.com/GCVCG/VolE"><img src="VolE/figs/Figure_7_114_VolE.png" alt="VolE results"></a>
+      <div class="cdesc">Open-source code on <a href="https://github.com/GCVCG/VolE">GitHub</a></div>
     </div>
   </div>
+</div>
+</div>
+<div class="container">
 
   <!-- ================= projects ================= -->
-  <div class="ctitle">Research projects</div>
+  <div class="ctitle">research projects</div>
   <div class="project">
     <img class="pico" src="VolE/figs/Figure_1_Our.png" alt="">
+    <div>
     <div class="ptitle">DeepFoodVol, IDEATE and A-BMC</div>
     AI-driven 3D reconstruction, food volume estimation from images, and biomedical imaging.<br>
     <span class="pfund">MICINN/AEI/FEDER and European Union NextGenerationEU/PRTR</span>
+    </div>
   </div>
   <div class="project">
     <img class="pico" src="VolE/figs/VolE_dataset_apple.png" alt="">
+    <div>
     <div class="ptitle">MUSAE</div>
     A human-centred factory for sustainable technology driven by the arts, with digital solutions in the food domain for human and planetary wellbeing.<br>
     <span class="pfund">EU Horizon Europe research and innovation programme</span>
+    </div>
   </div>
   <div class="project">
+    <div>
     <div class="ptitle">Smart-city video analytics (Korea)</div>
     Multi-view video analysis for intelligent surveillance, AI-convergence technologies for smart-city productivity, and personalized video summarization.<br>
     <span class="pfund">Korea Research Foundation (KRF) and Korea Institute for Advancement of Technology</span>
+    </div>
   </div>
   <div class="project">
+    <div>
     <div class="ptitle">Embedded systems (Pakistan)</div>
     Smart home automation, and real-time hand-gesture recognition for hearing-impaired people using Raspberry Pi and flex sensors.
+    </div>
   </div>
 
   <!-- ================= publications ================= -->
-  <div class="ctitle">Publications</div>
-  <p style="font-size:14px;color:#888">Highlighted entries (orange bar) are representative. Full list on <a href="https://scholar.google.com/citations?user=F0oIOJQAAAAJ&amp;hl=en">Google Scholar</a>.</p>
+  <div class="ctitle">publications</div>
+  <p class="note">Highlighted entries (orange bar) are representative. Full list on <a href="https://scholar.google.com/citations?user=F0oIOJQAAAAJ&amp;hl=en">Google Scholar</a>.</p>
 
   <div class="pub hl">
     <div class="pub-title"><a href="https://scholar.google.com/scholar?q=VolE%2B%2B%3A+A+Text-Guided+Point-Cloud+Framework+for+Food+3D+Reconstruction+and+Volume+Estimation">VolE++: A Text-Guided Point-Cloud Framework for Food 3D Reconstruction and Volume Estimation</a></div>
@@ -197,7 +215,7 @@
   </div>
 
   <!-- ================= awards ================= -->
-  <div class="ctitle">Honours &amp; awards</div>
+  <div class="ctitle">honours &amp; awards</div>
   <ul class="nodot">
     <li><span class="date">May 2025</span> Second place, MetaFood CVPR 2025 Challenge: 3D reconstruction from monocular multi-food images (team OneVol)</li>
     <li><span class="date">Jun 2024</span> First place, MetaFood CVPR 2024 Challenge: physically informed 3D food reconstruction (team VolETA)</li>
@@ -206,7 +224,7 @@
   </ul>
 
   <!-- ================= supervisors ================= -->
-  <div class="ctitle">Supervisors</div>
+  <div class="ctitle">supervisors</div>
   <div class="people">
     <div class="person">
       <img src="images/Petia.png" alt="Petia Radeva">
@@ -221,7 +239,7 @@
   </div>
 
   <!-- ================= misc ================= -->
-  <div class="ctitle">Misc</div>
+  <div class="ctitle">misc</div>
   <ul class="nodot">
     <li><b>Skills:</b> 3D computer vision, NeRF, point clouds, SfM, volume estimation, action and activity recognition, multimodal data analysis, embedded AI.</li>
     <li><b>Languages:</b> Urdu (native), English (C2), Spanish (A1).</li>
