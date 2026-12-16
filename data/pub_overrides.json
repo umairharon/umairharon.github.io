@@ -20,7 +20,9 @@
     "image": "images/papers/perbite.jpg",
     "links": {
       "arXiv": "https://arxiv.org/abs/2606.02021"
-    }
+    },
+    "note": "1st place, MetaFood CVPR 2026 Challenge: Continuous 3D Reconstruction While Eating",
+    "highlight": true
   },
   "F0oIOJQAAAAJ:hqOjcs7Dif8C": {
     "title": "Physically Informed 3D Food Reconstruction: Methods and Results",

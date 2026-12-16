@@ -94,8 +94,8 @@ home = f"""  <section class="hero">
   </p>
   <p>
     With my collaborators I released <a href="https://doi.org/10.6084/m9.figshare.31158847">FoodKit</a>, a public benchmark of
-    multi-view food videos with camera poses, 3D reconstructions and volume ground truth, and our teams won first and second place in
-    the MetaFood CVPR 2024 and 2025 challenges.
+    multi-view food videos with camera poses, 3D reconstructions and volume ground truth, and our teams won the MetaFood CVPR Challenge
+    twice (2024 and 2026) and were runner-up in 2025.
   </p>
   <p>
     Before my PhD, I received my Master's in Software Convergence from
@@ -112,6 +112,7 @@ home = f"""  <section class="hero">
   <h2 class="section">News</h2>
   <ul class="news">
     <li><span class="when">2026</span><span>🎓 Completed my <b>PhD in Computer Science</b> at the University of Barcelona and started as a <b>postdoctoral researcher</b> in the AIBA Lab with Prof. Petia Radeva.</span></li>
+    <li><span class="when">2026</span><span>🥇 Our team PerBite won <b>1st place</b> in the MetaFood CVPR 2026 Challenge: Continuous 3D Reconstruction While Eating.</span></li>
     <li><span class="when">Mar 2026</span><span>Oral presentation of PreVolE at VISAPP 2026.</span></li>
     <li><span class="when">2026</span><span><a href="https://doi.org/10.1038/s41598-026-38756-5">VolE</a> is published in <i>Scientific Reports</i>, together with the public <a href="https://doi.org/10.6084/m9.figshare.31158847">FoodKit dataset</a> (8.76 GB).</span></li>
     <li><span class="when">2026</span><span>The MetaFood challenge paper is published in the <i>IEEE Journal of Biomedical and Health Informatics</i>.</span></li>
@@ -172,8 +173,8 @@ research = """  <div class="page-head">
     <div class="meta">DOI: 10.6084/m9.figshare.31158847 · Code: <a href="https://github.com/GCVCG/VolE">github.com/GCVCG/VolE</a> · <a href="VolE/">VolE project page</a></div>
   </div>
   <div class="item">
-    <div class="item-head"><h3>MetaFood CVPR Challenges</h3><span class="when">2024 – 2025</span></div>
-    <p>🥇 1st place, MetaFood CVPR 2024 Challenge on physically informed 3D food reconstruction (team VolETA). 🥈 Runner-up, MetaFood CVPR 2025 Challenge on 3D reconstruction from monocular multi-food images (team OneVol).</p>
+    <div class="item-head"><h3>MetaFood CVPR Challenges</h3><span class="when">2024 – 2026</span></div>
+    <p>🥇 1st place, MetaFood CVPR 2026 Challenge on continuous 3D reconstruction while eating (team PerBite). 🥇 1st place, MetaFood CVPR 2024 Challenge on physically informed 3D food reconstruction (team VolETA). 🥈 Runner-up, MetaFood CVPR 2025 Challenge on 3D reconstruction from monocular multi-food images (team OneVol).</p>
   </div>
 
   <h2 class="section">Research Projects</h2>
@@ -293,6 +294,10 @@ cv = """  <div class="page-head">
   </ul>
 
   <h2 class="section">Honours &amp; Awards</h2>
+  <div class="item">
+    <div class="item-head"><h3>🥇 1st Place, MetaFood CVPR 2026 Challenge</h3><span class="when">2026</span></div>
+    <div class="where">Continuous 3D Reconstruction While Eating · Team PerBite (A. AlMughrabi, F. Al-Areqi, D. Fernández Gómez, U. Haroon, M. Bolaños, R. Marques, P. Radeva)</div>
+  </div>
   <div class="item">
     <div class="item-head"><h3>🥈 Runner-up, MetaFood CVPR 2025 Challenge</h3><span class="when">Jun 2025</span></div>
     <div class="where">3D Reconstruction from Monocular Multi-Food Images · Team OneVol (A. AlMughrabi, U. Haroon, R. Marques, P. Radeva)</div>
