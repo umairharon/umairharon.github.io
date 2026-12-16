@@ -111,7 +111,7 @@ home = f"""  <section class="hero">
 
   <h2 class="section">News</h2>
   <ul class="news">
-    <li><span class="when">2026</span><span>🎓 Completed my <b>PhD in Computer Science</b> at the University of Barcelona and started as a <b>postdoctoral researcher</b> in the AIBA Lab with Prof. Petia Radeva.</span></li>
+    <li><span class="when">Dec 2026</span><span>🎓 Started as a <b>postdoctoral researcher</b> in the AIBA Lab with Prof. Petia Radeva, after completing my <b>PhD in Computer Science</b> at the University of Barcelona.</span></li>
     <li><span class="when">2026</span><span>🥇 Our team PerBite won <b>1st place</b> in the MetaFood CVPR 2026 Challenge: Continuous 3D Reconstruction While Eating.</span></li>
     <li><span class="when">Mar 2026</span><span>Oral presentation of PreVolE at VISAPP 2026.</span></li>
     <li><span class="when">2026</span><span><a href="https://doi.org/10.1038/s41598-026-38756-5">VolE</a> is published in <i>Scientific Reports</i>, together with the public <a href="https://doi.org/10.6084/m9.figshare.31158847">FoodKit dataset</a> (8.76 GB).</span></li>
@@ -259,12 +259,12 @@ cv = """  <div class="page-head">
 
   <h2 class="section">Experience</h2>
   <div class="item">
-    <div class="item-head"><h3>Postdoctoral Researcher</h3><span class="when">2026 – present</span></div>
+    <div class="item-head"><h3>Postdoctoral Researcher</h3><span class="when">Dec 2026 – present</span></div>
     <div class="where">AIBA Lab, Department of Mathematics and Computer Science, University of Barcelona</div>
     <p>Research with Prof. Petia Radeva on 3D computer vision, NeRF, Structure from Motion and point clouds for food volume estimation and multimodal AI.</p>
   </div>
   <div class="item">
-    <div class="item-head"><h3>Pre-doctoral Researcher</h3><span class="when">Sep 2022 – 2026</span></div>
+    <div class="item-head"><h3>Pre-doctoral Researcher</h3><span class="when">Sep 2022 – Nov 2026</span></div>
     <div class="where">CVUB Lab, Department of Mathematics and Computer Science, University of Barcelona</div>
     <p>Camera pose estimation and 3D reconstruction with NeRF, SfM and point-cloud processing to produce accurate, scaled 3D models for food volume estimation from images, including unbounded scenes and complex geometry.</p>
   </div>
