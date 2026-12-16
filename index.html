@@ -5,248 +5,86 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Umair Haroon</title>
   <meta name="author" content="Umair Haroon">
-  <meta name="description" content="Umair Haroon: PhD researcher at the University of Barcelona working on 3D reconstruction, NeRF and food volume estimation.">
+  <meta name="description" content="Umair Haroon, PhD researcher at the University of Barcelona: 3D reconstruction, NeRF and food volume estimation.">
   <link rel="stylesheet" href="stylesheet.css">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👨‍💻</text></svg>">
+  <link rel="icon" href="images/UmairHaroon.png">
 </head>
 <body>
-<div class="container">
+<nav class="nav">
+  <div class="container">
+    <a class="brand" href="index.html">Umair Haroon</a>
+    <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="cv.html">CV</a></li>
+    </ul>
+  </div>
+</nav>
 
-  <!-- ================= header ================= -->
-  <div id="dhead">
-    <div id="dpic">
-      <img src="images/UmairHaroon.png" alt="Umair Haroon">
-    </div>
-    <div id="ddesc">
+<main class="container">
+  <section class="hero">
+    <img class="avatar" src="images/UmairHaroon.png" alt="Umair Haroon">
+    <div>
       <h1>Umair Haroon</h1>
-      <div class="tagline">I turn 2D images into accurate 3D models, mostly of food 🍩</div>
-      <div class="icons">
-        <a class="iico" href="mailto:umairharoon3797@gmail.com" title="Email">
-          <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
-        </a>
-        <a class="iico" href="data/Umair_Haroon_CV.pdf" title="CV">
-          <svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
-        </a>
-        <a class="iico" href="https://scholar.google.com/citations?user=F0oIOJQAAAAJ&amp;hl=en" title="Google Scholar">
-          <svg viewBox="0 0 24 24"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>
-        </a>
-        <a class="iico" href="https://www.linkedin.com/in/umair-haroon-8729611ab/" title="LinkedIn">
-          <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-        </a>
-        <a class="iico" href="https://github.com/umairharon" title="GitHub">
-          <svg viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
-        </a>
+      <div class="role">PhD Researcher in Computer Vision &amp; 3D Reconstruction</div>
+      <div class="affil"><a href="http://www.ub.edu/cvub/">CVUB Lab</a>, Department of Mathematics and Computer Science, <a href="https://www.ub.edu/web/portal/en/">University of Barcelona</a></div>
+      <div class="social">
+        <a class="btn" href="mailto:umairharoon3797@gmail.com"><svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>Email</a>
+        <a class="btn" href="data/Umair_Haroon_CV.pdf"><svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>CV</a>
+        <a class="btn" href="https://scholar.google.com/citations?user=F0oIOJQAAAAJ&amp;hl=en"><svg viewBox="0 0 24 24"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>Google Scholar</a>
+        <a class="btn" href="https://github.com/umairharon"><svg viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/umair-haroon-8729611ab/"><svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
       </div>
     </div>
-  </div>
+  </section>
 
-  <hr>
-
-  <!-- ================= timeline ================= -->
-  <div class="timeline">
-    <div class="tl-row">
-      <div class="timespan">2022 &ndash; now</div>
-      <div class="ico"><div class="entry-dot"></div><div class="logo" style="background:#9b1b30">UB</div></div>
-      <div class="desc">
-        PhD in Computer Science, <a href="https://web.ub.edu/web/ub/">University of Barcelona</a><br>
-        <span class="sub">Pre-doctoral researcher, CVUB Lab. 3D reconstruction, NeRF, SfM and point clouds for food volume estimation.</span>
-      </div>
-    </div>
-    <div class="tl-row">
-      <div class="timespan">2020 &ndash; 2022</div>
-      <div class="ico"><div class="entry-dot"></div><div class="logo" style="background:#c8102e">SJU</div></div>
-      <div class="desc">
-        MS in Software Convergence, <a href="https://eng.sejong.ac.kr/index.do">Sejong University</a>, Seoul<br>
-        <span class="sub">Research assistant, Intelligent Media Lab. Action, interaction and anomaly recognition; video summarization. GPA 4.33/4.5.</span>
-      </div>
-    </div>
-    <div class="tl-row">
-      <div class="timespan">2017 &ndash; 2020</div>
-      <div class="ico"><div class="entry-dot"></div><div class="logo" style="background:#1d6b3a">ICP</div></div>
-      <div class="desc">
-        Research assistant, Digital Image Processing Lab, <a href="https://icp.edu.pk">Islamia College Peshawar</a><br>
-        <span class="sub">IoT and embedded vision on Raspberry Pi and Arduino with multiple sensors.</span>
-      </div>
-    </div>
-    <div class="tl-row">
-      <div class="timespan">2014 &ndash; 2018</div>
-      <div class="ico"><div class="entry-dot"></div><div class="logo" style="background:#1d6b3a">ICP</div></div>
-      <div class="desc">
-        BS in Computer Science, <a href="https://icp.edu.pk">Islamia College Peshawar</a><br>
-        <span class="sub">Thesis: real-time hand-gesture recognition with Raspberry Pi and flex sensors. GPA 3.53/4.0.</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- ================= bio ================= -->
-  <div class="ctitle">bio</div>
+  <h2 class="section">About</h2>
   <p>
-    I am an AI/ML engineer finishing my PhD in Computer Science at the
-    <a href="https://www.ub.edu/web/portal/en/">University of Barcelona</a>, in the
-    <a href="https://mat.ub.edu/en/">Department of Mathematics and Computer Science</a>.
-    My doctoral research is on 3D reconstruction and volume estimation from 2D images, using point clouds,
-    Neural Radiance Fields (NeRF) and Structure from Motion (SfM), with food and dietary assessment as the main application.
+    I am a PhD candidate in Computer Science at the University of Barcelona, supervised by
+    <a href="https://scholar.google.com/citations?user=p_MCjd4AAAAJ&amp;hl=en">Prof. Petia Radeva</a> and
+    <a href="https://scholar.google.com/citations?user=hkriDdcAAAAJ&amp;hl=en&amp;oi=ao">Prof. Ricardo Marques</a>.
+    My research is on <b>3D reconstruction and volume estimation from 2D images</b>, combining Structure from Motion,
+    point clouds and Neural Radiance Fields to recover accurate, metrically scaled 3D models of real objects, with
+    food and dietary assessment as the main application.
   </p>
   <p>
-    Before that I did my Master's at Sejong University in Seoul, where I worked on action, interaction and anomaly
-    recognition, video summarization, object detection and image retrieval, using CNNs, 3D-CNNs, autoencoders, LSTMs and GRUs,
-    including lightweight models for edge and mobile devices. Earlier still, I built real-time systems on Raspberry Pi and Arduino.
+    Before my PhD, I received my Master's in Software Convergence from
+    <a href="https://eng.sejong.ac.kr/index.do">Sejong University</a>, Seoul, where I worked in the Intelligent Media Lab
+    on human action and interaction recognition, video anomaly detection and video summarization. Earlier, I built
+    real-time embedded vision systems on Raspberry Pi and Arduino at Islamia College Peshawar.
   </p>
-  <p>
-    Our team won <b>first place</b> in the CVPR 2024 MetaFood Challenge and <b>second place</b> in the CVPR 2025 MetaFood Challenge.
-  </p>
-
-</div>
-<!-- ================= highlights (full-width band) ================= -->
-<div class="band">
-<div class="container">
-  <div class="ctitle">highlights</div>
-  <div class="cards">
-    <div class="card">
-      <a href="VolE/"><img src="VolE/figs/VolE_Framework_v6.jpg" alt="VolE framework"></a>
-      <div class="cdesc"><a href="VolE/">VolE</a>: food 3D reconstruction &amp; volume estimation</div>
-    </div>
-    <div class="card">
-      <img src="VolE/figs/MTF_dataset_7.png" alt="MetaFood 2024">
-      <div class="cdesc">🥇 1st place, CVPR 2024 MetaFood Challenge</div>
-    </div>
-    <div class="card">
-      <img src="VolE/figs/VolE_Results_Donut00.png" alt="MetaFood 2025">
-      <div class="cdesc">🥈 2nd place, CVPR 2025 MetaFood Challenge</div>
-    </div>
-    <div class="card">
-      <a href="https://github.com/GCVCG/VolE"><img src="VolE/figs/Figure_7_114_VolE.png" alt="VolE results"></a>
-      <div class="cdesc">Open-source code on <a href="https://github.com/GCVCG/VolE">GitHub</a></div>
-    </div>
-  </div>
-</div>
-</div>
-<div class="container">
-
-  <!-- ================= projects ================= -->
-  <div class="ctitle">research projects</div>
-  <div class="project">
-    <img class="pico" src="VolE/figs/Figure_1_Our.png" alt="">
-    <div>
-    <div class="ptitle">DeepFoodVol, IDEATE and A-BMC</div>
-    AI-driven 3D reconstruction, food volume estimation from images, and biomedical imaging.<br>
-    <span class="pfund">MICINN/AEI/FEDER and European Union NextGenerationEU/PRTR</span>
-    </div>
-  </div>
-  <div class="project">
-    <img class="pico" src="VolE/figs/VolE_dataset_apple.png" alt="">
-    <div>
-    <div class="ptitle">MUSAE</div>
-    A human-centred factory for sustainable technology driven by the arts, with digital solutions in the food domain for human and planetary wellbeing.<br>
-    <span class="pfund">EU Horizon Europe research and innovation programme</span>
-    </div>
-  </div>
-  <div class="project">
-    <div>
-    <div class="ptitle">Smart-city video analytics (Korea)</div>
-    Multi-view video analysis for intelligent surveillance, AI-convergence technologies for smart-city productivity, and personalized video summarization.<br>
-    <span class="pfund">Korea Research Foundation (KRF) and Korea Institute for Advancement of Technology</span>
-    </div>
-  </div>
-  <div class="project">
-    <div>
-    <div class="ptitle">Embedded systems (Pakistan)</div>
-    Smart home automation, and real-time hand-gesture recognition for hearing-impaired people using Raspberry Pi and flex sensors.
-    </div>
+  <div class="interests">
+    <span class="tag">3D Reconstruction</span><span class="tag">Neural Radiance Fields</span>
+    <span class="tag">Structure from Motion</span><span class="tag">Point Clouds</span>
+    <span class="tag">Food Volume Estimation</span><span class="tag">Video Understanding</span>
   </div>
 
-  <!-- ================= publications ================= -->
-  <div class="ctitle">publications</div>
-  <p class="note">Highlighted entries (orange bar) are representative. Full list on <a href="https://scholar.google.com/citations?user=F0oIOJQAAAAJ&amp;hl=en">Google Scholar</a>.</p>
-
-  <div class="pub hl">
-    <div class="pub-title"><a href="https://scholar.google.com/scholar?q=VolE%2B%2B%3A+A+Text-Guided+Point-Cloud+Framework+for+Food+3D+Reconstruction+and+Volume+Estimation">VolE++: A Text-Guided Point-Cloud Framework for Food 3D Reconstruction and Volume Estimation</a></div>
-    <div class="pub-venue">Computer Analysis of Images and Patterns (CAIP), 2025</div>
-  </div>
-  <div class="pub">
-    <div class="pub-title"><a href="https://scholar.google.com/scholar?q=VolTex%3A+Food+Volume+Estimation+using+Text-Guided+Segmentation+and+Neural+Surface+Reconstruction">VolTex: Food Volume Estimation using Text-Guided Segmentation and Neural Surface Reconstruction</a></div>
-    <div class="pub-venue">CVPR Workshops, 2025</div>
-  </div>
-  <div class="pub">
-    <div class="pub-title"><a href="https://scholar.google.com/scholar?q=Enriching+Unbounded+Appearances+for+Neural+Radiance+Fields">Enriching Unbounded Appearances for Neural Radiance Fields</a></div>
-    <div class="pub-venue">Pattern Recognition and Image Analysis (IbPRIA), 2025</div>
-  </div>
-  <div class="pub hl">
-    <div class="pub-title"><a href="VolE/">VolE: A Point-cloud Framework for Food 3D Reconstruction and Volume Estimation</a></div>
-    <div class="pub-venue">arXiv, 2025</div>
-    <div class="pub-authors"><b>Umair Haroon</b>, Ahmad AlMughrabi, Ricardo Marques, Petia Radeva</div>
-    <div class="pub-links"><a href="VolE/">project page</a> / <a href="https://arxiv.org/pdf/2505.10205">arXiv</a> / <a href="https://github.com/GCVCG/VolE">code</a></div>
-  </div>
-  <div class="pub">
-    <div class="pub-title"><a href="https://scholar.google.com/scholar?q=MVSBoost%3A+An+Efficient+Point+Cloud-based+3D+Reconstruction">MVSBoost: An Efficient Point Cloud-based 3D Reconstruction</a></div>
-    <div class="pub-venue">CCIA, 2024</div>
-  </div>
-  <div class="pub hl">
-    <div class="pub-title"><a href="https://scholar.google.com/scholar?q=VolETA%3A+One-+and+Few-shot+Food+Volume+Estimation">VolETA: One- and Few-shot Food Volume Estimation</a></div>
-    <div class="pub-venue">arXiv, 2024 &middot; 1st place, CVPR 2024 MetaFood Challenge</div>
-  </div>
-  <div class="pub">
-    <div class="pub-title"><a href="https://scholar.google.com/scholar?q=MetaFood+CVPR+2024+Challenge+on+Physically+Informed+3D+Food+Reconstruction%3A+Methods+and+Results">MetaFood CVPR 2024 Challenge on Physically Informed 3D Food Reconstruction: Methods and Results</a></div>
-    <div class="pub-venue">arXiv, 2024</div>
-  </div>
-  <div class="pub hl">
-    <div class="pub-title"><a href="https://scholar.google.com/scholar?q=A+Multi-Stream+Sequence+Learning+Framework+for+Human+Interaction+Recognition">A Multi-Stream Sequence Learning Framework for Human Interaction Recognition</a></div>
-    <div class="pub-venue">IEEE Transactions on Human-Machine Systems, 2022</div>
-  </div>
-  <div class="pub">
-    <div class="pub-title"><a href="https://scholar.google.com/scholar?q=Deep+Learning+Assists+Surveillance+Experts%3A+Toward+Video+Data+Prioritization">Deep Learning Assists Surveillance Experts: Toward Video Data Prioritization</a></div>
-    <div class="pub-venue">IEEE Transactions on Industrial Informatics, 2022</div>
-  </div>
-  <div class="pub">
-    <div class="pub-title"><a href="https://scholar.google.com/scholar?q=Intelligent+Dual+Stream+CNN+and+Echo+State+Network+for+Anomaly+Detection">Intelligent Dual Stream CNN and Echo State Network for Anomaly Detection</a></div>
-    <div class="pub-venue">Knowledge-Based Systems, 2022</div>
-  </div>
-  <div class="pub">
-    <div class="pub-title"><a href="https://scholar.google.com/scholar?q=A+Comparative+Analysis+of+Efficient+CNN-Based+Brain+Tumor+Classification+Models">A Comparative Analysis of Efficient CNN-Based Brain Tumor Classification Models</a></div>
-    <div class="pub-venue">Generalization with Deep Learning, pp. 259&ndash;278, 2021</div>
-  </div>
-  <div class="pub">
-    <div class="pub-title"><a href="https://scholar.google.com/scholar?q=Human+Interaction+Recognition+through+Skeleton+Key-points+Estimation">Human Interaction Recognition through Skeleton Key-points Estimation</a></div>
-    <div class="pub-venue">6th International Conference on Next Generation Computing, 2020</div>
-  </div>
-  <div class="pub">
-    <div class="pub-title"><a href="https://scholar.google.com/scholar?q=Raspberry+Pi+Based+Real-Time+Hand-Gesture+Recognition+Using+Flex+Sensors">Raspberry Pi Based Real-Time Hand-Gesture Recognition Using Flex Sensors</a></div>
-    <div class="pub-venue">4th International Conference on Next Generation Computing, 2018</div>
-  </div>
-
-  <!-- ================= awards ================= -->
-  <div class="ctitle">honours &amp; awards</div>
-  <ul class="nodot">
-    <li><span class="date">May 2025</span> Second place, MetaFood CVPR 2025 Challenge: 3D reconstruction from monocular multi-food images (team OneVol)</li>
-    <li><span class="date">Jun 2024</span> First place, MetaFood CVPR 2024 Challenge: physically informed 3D food reconstruction (team VolETA)</li>
-    <li><span class="date">2022</span> FI-SDUR pre-doctoral scholarship, University of Barcelona</li>
-    <li><span class="date">2020</span> Full study scholarship, Sejong University</li>
+  <h2 class="section">News</h2>
+  <ul class="news">
+    <li><span class="when">2026</span><span><a href="https://doi.org/10.1038/s41598-026-38756-5">VolE</a> is published in <i>Scientific Reports</i>.</span></li>
+    <li><span class="when">2026</span><span><a href="https://doi.org/10.1016/j.eswa.2026.135234">BenchSeg</a> is published in <i>Expert Systems with Applications</i>.</span></li>
+    <li><span class="when">2026</span><span>PreVolE presented at VISAPP 2026; VolE-Complete published in the <i>Journal of Image and Graphics</i>.</span></li>
+    <li><span class="when">2026</span><span>The MetaFood challenge paper is published in the <i>IEEE Journal of Biomedical and Health Informatics</i>.</span></li>
+    <li><span class="when">May 2025</span><span>🥈 Our team OneVol won <b>2nd place</b> in the MetaFood CVPR 2025 Challenge on 3D reconstruction from monocular multi-food images.</span></li>
+    <li><span class="when">2025</span><span>VolE++ at CAIP 2025, VolTex at the CVPR 2025 Workshops, and our NeRF paper at IbPRIA 2025.</span></li>
+    <li><span class="when">Jun 2024</span><span>🥇 Our team VolETA won <b>1st place</b> in the MetaFood CVPR 2024 Challenge on physically informed 3D food reconstruction.</span></li>
+    <li><span class="when">2022</span><span>Started my PhD at the University of Barcelona with an FI-SDUR pre-doctoral scholarship.</span></li>
   </ul>
 
-  <!-- ================= supervisors ================= -->
-  <div class="ctitle">supervisors</div>
-  <div class="people">
-    <div class="person">
-      <img src="images/Petia.png" alt="Petia Radeva">
-      <div><a href="https://scholar.google.com/citations?user=p_MCjd4AAAAJ&amp;hl=en">Prof. Petia Radeva</a><br>
-        Full Professor, University of Barcelona; head of the Computer Vision and Machine Learning group (CVMLUB); senior researcher at the Computer Vision Center.</div>
-    </div>
-    <div class="person">
-      <img src="images/Professor_Ricardo.png" alt="Ricardo Marques">
-      <div><a href="https://scholar.google.com/citations?user=hkriDdcAAAAJ&amp;hl=en&amp;oi=ao">Prof. Ricardo Marques</a><br>
-        Serra Húnter Lecturer, Department of Mathematics and Computer Science, University of Barcelona.</div>
-    </div>
+  <h2 class="section">Selected Publications</h2>
+  <div id="selected-pubs"><p>Loading…</p></div>
+  <p style="margin-top:16px"><a class="btn primary" href="publications.html">All publications →</a></p>
+
+</main>
+
+<footer>
+  <div class="container">
+    <span>© 2026 Umair Haroon · University of Barcelona</span>
+    <span><a href="mailto:umairharoon3797@gmail.com">umairharoon3797@gmail.com</a></span>
   </div>
-
-  <!-- ================= misc ================= -->
-  <div class="ctitle">misc</div>
-  <ul class="nodot">
-    <li><b>Skills:</b> 3D computer vision, NeRF, point clouds, SfM, volume estimation, action and activity recognition, multimodal data analysis, embedded AI.</li>
-    <li><b>Languages:</b> Urdu (native), English (C2), Spanish (A1).</li>
-    <li><b>CV:</b> <a href="data/Umair_Haroon_CV.pdf">download PDF</a></li>
-  </ul>
-
-  <footer>Layout inspired by <a href="https://karpathy.ai/">karpathy.ai</a>.</footer>
-</div>
+</footer>
+<script src="js/site.js"></script>
 </body>
 </html>

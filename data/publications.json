@@ -1,0 +1,253 @@
+{
+  "updated": "2026-12-16",
+  "profile": "https://scholar.google.com/citations?user=F0oIOJQAAAAJ",
+  "stats": {
+    "citations": 227,
+    "h_index": 8,
+    "i10_index": 7
+  },
+  "publications": [
+    {
+      "id": "F0oIOJQAAAAJ:3fE2CSJIrl8C",
+      "title": "BenchSeg: A Densely Annotated Dataset and Benchmark for Multi-View Food Video Segmentation",
+      "authors": "Ahmad AlMughrabi, Guillermo Rivo, Farid Al-Areqi, Carlos Jiménez-Farfán, Umair Haroon, Hyunjun Jung, Benjamin Busam, Ricardo Marques, Petia Radeva",
+      "venue": "Expert Systems with Applications",
+      "year": 2026,
+      "citations": 3,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:3fE2CSJIrl8C",
+      "type": "Journal",
+      "image": "images/papers/benchseg.jpg",
+      "links": {
+        "paper": "https://doi.org/10.1016/j.eswa.2026.135234",
+        "arXiv": "https://arxiv.org/abs/2601.07581"
+      }
+    },
+    {
+      "id": "F0oIOJQAAAAJ:0EnyYjriUFMC",
+      "title": "PerBite: A Curated Diagnostic Workflow for Bite-Aware Food Volume Estimation",
+      "authors": "Ahmad AlMughrabi, Farid Al-Areqi, David Fernández Gómez, Umair Haroon, Marc Bolaños, Ricardo Marques, Petia Radeva",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "citations": 0,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:0EnyYjriUFMC",
+      "type": "Preprint",
+      "image": "images/papers/perbite.jpg",
+      "links": {
+        "arXiv": "https://arxiv.org/abs/2606.02021"
+      }
+    },
+    {
+      "id": "F0oIOJQAAAAJ:hqOjcs7Dif8C",
+      "title": "Physically Informed 3D Food Reconstruction: Methods and Results",
+      "authors": "Jiangpeng He, Yuhao Chen, Gautham Vinod, Xiaoyan Zhang, Talha Ibn Mahmud, Ahmad AlMughrabi, Umair Haroon, Ricardo Marques, Petia Radeva, Yawei Jueluo, Chengyu Shi, Pengyu Wang, Pengcheng Xi, Alex Wong, Fengqing Zhu",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "year": 2026,
+      "citations": 21,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:hqOjcs7Dif8C",
+      "type": "Journal",
+      "image": "images/papers/metafood2024.jpg",
+      "note": "Our team VolETA won 1st place in the MetaFood CVPR 2024 Challenge",
+      "links": {
+        "paper": "https://doi.org/10.1109/jbhi.2026.3669573",
+        "arXiv": "https://arxiv.org/abs/2407.09285"
+      }
+    },
+    {
+      "id": "F0oIOJQAAAAJ:W7OEmFMy1HYC",
+      "title": "VolE: A Point-Cloud Framework for Food 3D Reconstruction and Volume Estimation",
+      "authors": "Umair Haroon, Ahmad AlMughrabi, Thanasis Zoumpekas, Ricardo Marques, Petia Radeva",
+      "venue": "Scientific Reports",
+      "year": 2026,
+      "citations": 10,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:W7OEmFMy1HYC",
+      "type": "Journal",
+      "image": "images/papers/vole.jpg",
+      "highlight": true,
+      "links": {
+        "paper": "https://doi.org/10.1038/s41598-026-38756-5",
+        "arXiv": "https://arxiv.org/abs/2505.10205",
+        "project": "VolE/",
+        "code": "https://github.com/GCVCG/VolE",
+        "dataset": "https://doi.org/10.6084/m9.figshare.31158847"
+      }
+    },
+    {
+      "id": "F0oIOJQAAAAJ:8k81kl-MbHgC",
+      "title": "PreVolE: A Robust Data-Driven Framework for Text-Guided Food Volume Estimation",
+      "authors": "Umair Haroon, Ahmad AlMughrabi, Ricardo Marques, Petia Radeva",
+      "venue": "VISAPP",
+      "year": 2026,
+      "citations": 0,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:8k81kl-MbHgC",
+      "type": "Conference",
+      "highlight": true,
+      "links": {
+        "paper": "https://doi.org/10.5220/0014366700004084"
+      }
+    },
+    {
+      "id": "F0oIOJQAAAAJ:5nxA0vEk-isC",
+      "title": "VolE-Complete: Enhancing Food 3D Reconstruction and Volume Estimation with Symmetry-Guided Point Cloud Completion",
+      "authors": "Umair Haroon, Ahmad AlMughrabi, Ricardo Marques, Petia Radeva",
+      "venue": "Journal of Image and Graphics",
+      "year": 2026,
+      "citations": 1,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:5nxA0vEk-isC",
+      "type": "Journal",
+      "image": "images/papers/vole_complete.jpg",
+      "highlight": true,
+      "links": {
+        "paper": "https://doi.org/10.18178/joig.14.3.454-461",
+        "pdf": "https://www.joig.net/2026/JOIG-V14N3-454.pdf"
+      }
+    },
+    {
+      "id": "F0oIOJQAAAAJ:LkGwnXOMwfcC",
+      "title": "VolE++: A Text-Guided Point-Cloud Framework for Food 3D Reconstruction and Volume Estimation",
+      "authors": "Umair Haroon, Ahmad AlMughrabi, Ricardo Marques, Petia Radeva",
+      "venue": "CAIP (LNCS)",
+      "year": 2025,
+      "citations": 4,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:LkGwnXOMwfcC",
+      "type": "Conference",
+      "highlight": true,
+      "links": {
+        "paper": "https://doi.org/10.1007/978-3-032-04968-1_33"
+      }
+    },
+    {
+      "id": "F0oIOJQAAAAJ:roLk4NBRz8UC",
+      "title": "Enriching Unbounded Appearances for Neural Radiance Fields",
+      "authors": "Ahmad AlMughrabi, Umair Haroon, Ricardo Marques, Petia Radeva",
+      "venue": "IbPRIA (LNCS)",
+      "year": 2025,
+      "citations": 8,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:roLk4NBRz8UC",
+      "type": "Conference",
+      "image": "images/papers/prenerf360.jpg",
+      "links": {
+        "paper": "https://doi.org/10.1007/978-3-031-99565-1_7",
+        "arXiv": "https://arxiv.org/abs/2303.12234"
+      }
+    },
+    {
+      "id": "F0oIOJQAAAAJ:YsMSGLbcyi4C",
+      "title": "VolTex: Food Volume Estimation using Text-Guided Segmentation and Neural Surface Reconstruction",
+      "authors": "Ahmad AlMughrabi, Umair Haroon, Ricardo Marques, Petia Radeva",
+      "venue": "CVPR Workshops",
+      "year": 2025,
+      "citations": 11,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:YsMSGLbcyi4C",
+      "type": "Workshop",
+      "image": "images/papers/voltex.jpg",
+      "links": {
+        "paper": "https://doi.org/10.1109/cvprw67362.2025.00049",
+        "arXiv": "https://arxiv.org/abs/2506.02895"
+      }
+    },
+    {
+      "id": "F0oIOJQAAAAJ:Tyk-4Ss8FVUC",
+      "title": "VolETA: One- and Few-Shot Food Volume Estimation",
+      "authors": "Ahmad AlMughrabi, Umair Haroon, Ricardo Marques, Petia Radeva",
+      "venue": "arXiv preprint",
+      "year": 2024,
+      "citations": 10,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:Tyk-4Ss8FVUC",
+      "type": "Preprint",
+      "image": "images/papers/voleta.jpg",
+      "highlight": true,
+      "note": "1st place, MetaFood CVPR 2024 Challenge",
+      "links": {
+        "arXiv": "https://arxiv.org/abs/2407.01717"
+      }
+    },
+    {
+      "id": "F0oIOJQAAAAJ:zYLM7Y9cAGgC",
+      "title": "MVSBoost: An Efficient Point Cloud-Based 3D Reconstruction",
+      "authors": "Umair Haroon, Ahmad AlMughrabi, Ricardo Marques, Petia Radeva",
+      "venue": "CCIA (Frontiers in AI and Applications)",
+      "year": 2024,
+      "citations": 8,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:zYLM7Y9cAGgC",
+      "type": "Conference",
+      "image": "images/papers/mvsboost.jpg",
+      "links": {
+        "paper": "https://doi.org/10.3233/faia240440",
+        "arXiv": "https://arxiv.org/abs/2406.13515"
+      }
+    },
+    {
+      "id": "F0oIOJQAAAAJ:UeHWp8X0CEIC",
+      "title": "Deep Learning Assists Surveillance Experts: Toward Video Data Prioritization",
+      "authors": "Tanveer Hussain, Fath U Min Ullah, Samee U. Khan, Amin Ullah, Umair Haroon, Khan Muhammad, Sung Wook Baik, Victor Hugo C. de Albuquerque",
+      "venue": "IEEE Transactions on Industrial Informatics",
+      "year": 2022,
+      "citations": 6,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:UeHWp8X0CEIC",
+      "type": "Journal",
+      "links": {
+        "paper": "https://doi.org/10.1109/tii.2022.3213569"
+      }
+    },
+    {
+      "id": "F0oIOJQAAAAJ:qjMakFHDy7sC",
+      "title": "Intelligent Dual Stream CNN and Echo State Network for Anomaly Detection",
+      "authors": "Waseem Ullah, Tanveer Hussain, Zulfiqar Ahmad Khan, Umair Haroon, Sung Wook Baik",
+      "venue": "Knowledge-Based Systems",
+      "year": 2022,
+      "citations": 106,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:qjMakFHDy7sC",
+      "type": "Journal",
+      "links": {
+        "paper": "https://doi.org/10.1016/j.knosys.2022.109456"
+      }
+    },
+    {
+      "id": "F0oIOJQAAAAJ:2osOgNQ5qMEC",
+      "title": "A Study of Human Interaction Recognition based on Dual-Stream Sequence Learning Framework",
+      "authors": "U Haroon",
+      "venue": "Master's thesis, Sejong University",
+      "year": 2022,
+      "citations": 0,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:2osOgNQ5qMEC",
+      "type": "Thesis"
+    },
+    {
+      "id": "F0oIOJQAAAAJ:d1gkVwhDpl0C",
+      "title": "A Multi-Stream Sequence Learning Framework for Human Interaction Recognition",
+      "authors": "Umair Haroon, Amin Ullah, Tanveer Hussain, Waseem Ullah, Muhammad Sajjad, Khan Muhammad, Mi Young Lee, Sung Wook Baik",
+      "venue": "IEEE Transactions on Human-Machine Systems",
+      "year": 2022,
+      "citations": 25,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:d1gkVwhDpl0C",
+      "type": "Journal",
+      "highlight": true,
+      "links": {
+        "paper": "https://doi.org/10.1109/thms.2021.3138708"
+      }
+    },
+    {
+      "id": "F0oIOJQAAAAJ:WF5omc3nYNoC",
+      "title": "A Novel Homogenous and Heterogenous Data Fusion and Visualization System",
+      "authors": "MJ Kim, CM Kwon, SM Lee, H Umair, K Abbas, MY Lee, SW Baik",
+      "venue": "Korean Institute of Next Generation Computing Conference",
+      "year": 2021,
+      "citations": 0,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:WF5omc3nYNoC",
+      "type": "Conference"
+    },
+    {
+      "id": "F0oIOJQAAAAJ:u5HHmVD_uO8C",
+      "title": "A Comparative Analysis of Efficient CNN-Based Brain Tumor Classification Models",
+      "authors": "Tanveer Hussain, Amin Ullah, Umair Haroon, Khan Muhammad, Sung Wook Baik",
+      "venue": "Generalization with Deep Learning (World Scientific)",
+      "year": 2021,
+      "citations": 14,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:u5HHmVD_uO8C",
+      "type": "Book chapter",
+      "links": {
+        "paper": "https://doi.org/10.1142/9789811218842_0011"
+      }
+    }
+  ]
+}

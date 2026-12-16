@@ -9,9 +9,13 @@ on:
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
+  # Refresh publications from Google Scholar every Monday at 06:00 UTC
+  schedule:
+    - cron: "0 6 * * 1"
+
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -28,6 +32,19 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Update publications from Google Scholar
+        continue-on-error: true
+        run: python3 scripts/update_publications.py
+      - name: Commit updated publication data
+        continue-on-error: true
+        run: |
+          if [ -n "$(git status --porcelain data/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/publications.json data/scholar_raw.json
+            git commit -m "Update publications from Google Scholar"
+            git push
+          fi
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Build with Jekyll

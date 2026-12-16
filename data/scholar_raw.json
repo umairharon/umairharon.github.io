@@ -1,0 +1,201 @@
+{
+  "pubs": [
+    {
+      "id": "F0oIOJQAAAAJ:3fE2CSJIrl8C",
+      "title": "BenchSeg: A Densely Annotated Dataset and Benchmark for Multi-View Food Video Segmentation",
+      "authors": "A AlMughrabi, G Rivo, F Al-Areqi, C Jiménez-Farfàn, U Haroon, H Jung, ...",
+      "venue": "Expert Systems with Applications, 135234",
+      "year": 2026,
+      "citations": 0,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:3fE2CSJIrl8C"
+    },
+    {
+      "id": "F0oIOJQAAAAJ:0EnyYjriUFMC",
+      "title": "PerBite: A Curated Diagnostic Workflow for Bite-Aware Food Volume Estimation",
+      "authors": "A AlMughrabi, F Al-Areqi, DF Gómez, U Haroon, M Bolaños, R Marques, ...",
+      "venue": "arXiv preprint arXiv:2606.02021",
+      "year": 2026,
+      "citations": 0,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:0EnyYjriUFMC"
+    },
+    {
+      "id": "F0oIOJQAAAAJ:MXK_kJrjxJIC",
+      "title": "Physically Informed 3D Food Reconstruction: Methods and Results",
+      "authors": "P Wang, P Xi, A Wong, F Zhu, J He, Y Chen, G Vinod, X Zhang, ...",
+      "venue": "Institute of Electrical and Electronics Engineers (IEEE)",
+      "year": 2026,
+      "citations": 0,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:MXK_kJrjxJIC"
+    },
+    {
+      "id": "F0oIOJQAAAAJ:hqOjcs7Dif8C",
+      "title": "Physically informed 3d food reconstruction: Methods and results",
+      "authors": "J He, Y Chen, G Vinod, X Zhang, TI Mahmud, A AlMughrabi, U Haroon, ...",
+      "venue": "IEEE Journal of Biomedical and Health Informatics 1",
+      "year": 2026,
+      "citations": 3,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:hqOjcs7Dif8C"
+    },
+    {
+      "id": "F0oIOJQAAAAJ:W7OEmFMy1HYC",
+      "title": "VolE: A point-cloud framework for food 3D reconstruction and volume estimation",
+      "authors": "U Haroon, A AlMughrabi, T Zoumpekas, R Marques, P Radeva",
+      "venue": "Scientific Reports 16 (1), 8648",
+      "year": 2026,
+      "citations": 10,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:W7OEmFMy1HYC"
+    },
+    {
+      "id": "F0oIOJQAAAAJ:UebtZRa9Y70C",
+      "title": "Benchseg: A large-scale dataset and benchmark for multi-view food video segmentation",
+      "authors": "A AlMughrabi, G Rivo, C Jiménez-Farfán, U Haroon, F Al-Areqi, H Jung, ...",
+      "venue": "arXiv preprint arXiv:2601.07581",
+      "year": 2026,
+      "citations": 3,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:UebtZRa9Y70C"
+    },
+    {
+      "id": "F0oIOJQAAAAJ:8k81kl-MbHgC",
+      "title": "PreVolE: A Robust Data-Driven Framework for Text-Guided Food Volume Estimation.",
+      "authors": "U Haroon, A AlMughrabi, R Marques, P Radeva",
+      "venue": "VISAPP (3), 503-511",
+      "year": 2026,
+      "citations": 0,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:8k81kl-MbHgC"
+    },
+    {
+      "id": "F0oIOJQAAAAJ:5nxA0vEk-isC",
+      "title": "VolE-Complete: Enhancing Food 3D Reconstruction and Volume Estimation with Symmetry-Guided Point Cloud Completion",
+      "authors": "U Haroon, A AlMughrabi, R Marques, P Radeva",
+      "venue": "Journal of Image and Graphics 14 (3)",
+      "year": 2026,
+      "citations": 1,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:5nxA0vEk-isC"
+    },
+    {
+      "id": "F0oIOJQAAAAJ:LkGwnXOMwfcC",
+      "title": "VolE: A Text-Guided Point-Cloud Framework for Food 3D Reconstruction and Volume Estimation",
+      "authors": "U Haroon, A AlMughrabi, R Marques, P Radeva",
+      "venue": "International Conference on Computer Analysis of Images and Patterns, 386-397",
+      "year": 2025,
+      "citations": 4,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:LkGwnXOMwfcC"
+    },
+    {
+      "id": "F0oIOJQAAAAJ:roLk4NBRz8UC",
+      "title": "Enriching Unbounded Appearances for Neural Radiance Fields",
+      "authors": "A AlMughrabi, U Haroon, R Marques, P Radeva",
+      "venue": "Iberian Conference on Pattern Recognition and Image Analysis, 80-96",
+      "year": 2025,
+      "citations": 0,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:roLk4NBRz8UC"
+    },
+    {
+      "id": "F0oIOJQAAAAJ:YsMSGLbcyi4C",
+      "title": "VolTex: Food volume estimation using text-guided segmentation and neural surface reconstruction",
+      "authors": "A AlMughrabi, U Haroon, R Marques, P Radeva",
+      "venue": "2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition …",
+      "year": 2025,
+      "citations": 11,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:YsMSGLbcyi4C"
+    },
+    {
+      "id": "F0oIOJQAAAAJ:Y0pCki6q_DkC",
+      "title": "Metafood cvpr 2024 challenge on physically informed 3d food reconstruction: Methods and results",
+      "authors": "J He, Y Chen, G Vinod, TI Mahmud, F Zhu, E Delp, A Wong, P Xi, ...",
+      "venue": "arXiv preprint arXiv:2407.09285",
+      "year": 2024,
+      "citations": 18,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:Y0pCki6q_DkC"
+    },
+    {
+      "id": "F0oIOJQAAAAJ:Tyk-4Ss8FVUC",
+      "title": "Voleta: One-and few-shot food volume estimation",
+      "authors": "A AlMughrabi, U Haroon, R Marques, P Radeva",
+      "venue": "arXiv preprint arXiv:2407.01717",
+      "year": 2024,
+      "citations": 10,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:Tyk-4Ss8FVUC"
+    },
+    {
+      "id": "F0oIOJQAAAAJ:zYLM7Y9cAGgC",
+      "title": "Mvsboost: An efficient point cloud-based 3d reconstruction",
+      "authors": "U Haroon, A AlMughrabi, R Marques, P Radeva",
+      "venue": "Artificial Intelligence Research and Development, 223-232",
+      "year": 2024,
+      "citations": 8,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:zYLM7Y9cAGgC"
+    },
+    {
+      "id": "F0oIOJQAAAAJ:Se3iqnhoufwC",
+      "title": "Pre-nerf 360: Enriching unbounded appearances for neural radiance fields",
+      "authors": "A AlMughrabi, U Haroon, R Marques, P Radeva",
+      "venue": "arXiv preprint arXiv:2303.12234",
+      "year": 2023,
+      "citations": 8,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:Se3iqnhoufwC"
+    },
+    {
+      "id": "F0oIOJQAAAAJ:UeHWp8X0CEIC",
+      "title": "Deep learning assists surveillance experts: Toward video data prioritization",
+      "authors": "T Hussain, FUM Ullah, SU Khan, A Ullah, U Haroon, K Muhammad, ...",
+      "venue": "IEEE Transactions on Industrial Informatics 19 (7), 7946-7956",
+      "year": 2022,
+      "citations": 6,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:UeHWp8X0CEIC"
+    },
+    {
+      "id": "F0oIOJQAAAAJ:qjMakFHDy7sC",
+      "title": "Intelligent dual stream CNN and echo state network for anomaly detection",
+      "authors": "W Ullah, T Hussain, ZA Khan, U Haroon, SW Baik",
+      "venue": "Knowledge-Based Systems 253, 109456",
+      "year": 2022,
+      "citations": 106,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:qjMakFHDy7sC"
+    },
+    {
+      "id": "F0oIOJQAAAAJ:2osOgNQ5qMEC",
+      "title": "A Study of Human Interaction Recognition based on Dual-Stream Sequence Learning Framework",
+      "authors": "U Haroon",
+      "venue": "",
+      "year": 2022,
+      "citations": 0,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:2osOgNQ5qMEC"
+    },
+    {
+      "id": "F0oIOJQAAAAJ:d1gkVwhDpl0C",
+      "title": "A multi-stream sequence learning framework for human interaction recognition",
+      "authors": "U Haroon, A Ullah, T Hussain, W Ullah, M Sajjad, K Muhammad, MY Lee, ...",
+      "venue": "IEEE Transactions on Human-Machine Systems 52 (3), 435-444",
+      "year": 2022,
+      "citations": 25,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:d1gkVwhDpl0C"
+    },
+    {
+      "id": "F0oIOJQAAAAJ:WF5omc3nYNoC",
+      "title": "A Novel Homogenous and Heterogenous Data Fusion and Visualization System",
+      "authors": "MJ Kim, CM Kwon, SM Lee, H Umair, K Abbas, MY Lee, SW Baik",
+      "venue": "한국차세대컴퓨팅학회 학술대회, 258-260",
+      "year": 2021,
+      "citations": 0,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:WF5omc3nYNoC"
+    },
+    {
+      "id": "F0oIOJQAAAAJ:u5HHmVD_uO8C",
+      "title": "A comparative analysis of efficient CNN-based brain tumor classification models",
+      "authors": "T Hussain, A Ullah, U Haroon, K Muhammad, SW Baik",
+      "venue": "Generalization with deep learning: for improvement on sensing capability …",
+      "year": 2021,
+      "citations": 14,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:u5HHmVD_uO8C"
+    }
+  ],
+  "stats": [
+    227,
+    227,
+    8,
+    8,
+    7,
+    7
+  ]
+}
