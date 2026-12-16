@@ -13,13 +13,12 @@
       "authors": "Ahmad AlMughrabi, Guillermo Rivo, Farid Al-Areqi, Carlos Jiménez-Farfán, Umair Haroon, Hyunjun Jung, Benjamin Busam, Ricardo Marques, Petia Radeva",
       "venue": "Expert Systems with Applications",
       "year": 2026,
-      "citations": 3,
+      "citations": 0,
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:3fE2CSJIrl8C",
       "type": "Journal",
       "image": "images/papers/benchseg.jpg",
       "links": {
-        "paper": "https://doi.org/10.1016/j.eswa.2026.135234",
-        "arXiv": "https://arxiv.org/abs/2601.07581"
+        "paper": "https://doi.org/10.1016/j.eswa.2026.135234"
       }
     },
     {
@@ -44,14 +43,13 @@
       "authors": "Jiangpeng He, Yuhao Chen, Gautham Vinod, Xiaoyan Zhang, Talha Ibn Mahmud, Ahmad AlMughrabi, Umair Haroon, Ricardo Marques, Petia Radeva, Yawei Jueluo, Chengyu Shi, Pengyu Wang, Pengcheng Xi, Alex Wong, Fengqing Zhu",
       "venue": "IEEE Journal of Biomedical and Health Informatics",
       "year": 2026,
-      "citations": 21,
+      "citations": 3,
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:hqOjcs7Dif8C",
       "type": "Journal",
       "image": "images/papers/metafood2024.jpg",
       "note": "Our team VolETA won 1st place in the MetaFood CVPR 2024 Challenge",
       "links": {
-        "paper": "https://doi.org/10.1109/jbhi.2026.3669573",
-        "arXiv": "https://arxiv.org/abs/2407.09285"
+        "paper": "https://doi.org/10.1109/jbhi.2026.3669573"
       }
     },
     {
@@ -75,6 +73,20 @@
       "note": "Posters at ACMCV 2025 and DLBCN 2025"
     },
     {
+      "id": "F0oIOJQAAAAJ:UebtZRa9Y70C",
+      "title": "BenchSeg: A Large-Scale Dataset and Benchmark for Multi-View Food Video Segmentation",
+      "authors": "Ahmad AlMughrabi, Guillermo Rivo, Carlos Jiménez-Farfán, Umair Haroon, Farid Al-Areqi, Hyunjun Jung, Benjamin Busam, Ricardo Marques, Petia Radeva",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "citations": 3,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:UebtZRa9Y70C",
+      "type": "Preprint",
+      "image": "images/papers/benchseg.jpg",
+      "links": {
+        "arXiv": "https://arxiv.org/abs/2601.07581"
+      }
+    },
+    {
       "id": "F0oIOJQAAAAJ:8k81kl-MbHgC",
       "title": "PreVolE: A Robust Data-Driven Framework for Text-Guided Food Volume Estimation",
       "authors": "Umair Haroon, Ahmad AlMughrabi, Ricardo Marques, Petia Radeva",
@@ -85,9 +97,11 @@
       "type": "Conference",
       "highlight": true,
       "links": {
-        "paper": "https://doi.org/10.5220/0014366700004084"
+        "paper": "https://doi.org/10.5220/0014366700004084",
+        "PDF": "https://www.scitepress.org/Papers/2026/143667/143667.pdf"
       },
-      "note": "Oral presentation at VISAPP 2026"
+      "note": "Oral presentation at VISAPP 2026",
+      "image": "images/papers/prevole.jpg"
     },
     {
       "id": "F0oIOJQAAAAJ:5nxA0vEk-isC",
@@ -119,7 +133,8 @@
       "links": {
         "paper": "https://doi.org/10.1007/978-3-032-04968-1_33"
       },
-      "note": "Oral presentation at CAIP 2025"
+      "note": "Oral presentation at CAIP 2025",
+      "image": "images/papers/volepp.jpg"
     },
     {
       "id": "F0oIOJQAAAAJ:roLk4NBRz8UC",
@@ -127,13 +142,12 @@
       "authors": "Ahmad AlMughrabi, Umair Haroon, Ricardo Marques, Petia Radeva",
       "venue": "IbPRIA (LNCS)",
       "year": 2025,
-      "citations": 8,
+      "citations": 0,
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:roLk4NBRz8UC",
       "type": "Conference",
       "image": "images/papers/prenerf360.jpg",
       "links": {
-        "paper": "https://doi.org/10.1007/978-3-031-99565-1_7",
-        "arXiv": "https://arxiv.org/abs/2303.12234"
+        "paper": "https://doi.org/10.1007/978-3-031-99565-1_7"
       },
       "note": "Oral presentation at IbPRIA 2025"
     },
@@ -152,6 +166,21 @@
         "arXiv": "https://arxiv.org/abs/2506.02895"
       },
       "note": "Poster at the 2nd MetaFood Workshop, CVPR 2025"
+    },
+    {
+      "id": "F0oIOJQAAAAJ:Y0pCki6q_DkC",
+      "title": "MetaFood CVPR 2024 Challenge on Physically Informed 3D Food Reconstruction: Methods and Results",
+      "authors": "Jiangpeng He, Yuhao Chen, Gautham Vinod, Talha Ibn Mahmud, Fengqing Zhu, Edward Delp, Alexander Wong, Pengcheng Xi, Ahmad AlMughrabi, Umair Haroon, Ricardo Marques, Petia Radeva, Jiadong Tang, Dianyi Yang, Yu Gao, Zhaoxiang Liang, Yawei Jueluo, Chengyu Shi, Pengyu Wang",
+      "venue": "arXiv preprint",
+      "year": 2024,
+      "citations": 18,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:Y0pCki6q_DkC",
+      "type": "Preprint",
+      "image": "images/papers/metafood2024.jpg",
+      "note": "Our team VolETA won 1st place in the MetaFood CVPR 2024 Challenge",
+      "links": {
+        "arXiv": "https://arxiv.org/abs/2407.09285"
+      }
     },
     {
       "id": "F0oIOJQAAAAJ:Tyk-4Ss8FVUC",
@@ -186,6 +215,20 @@
       "note": "Oral presentation at CCIA 2024, Barcelona"
     },
     {
+      "id": "F0oIOJQAAAAJ:Se3iqnhoufwC",
+      "title": "Pre-NeRF 360: Enriching Unbounded Appearances for Neural Radiance Fields",
+      "authors": "Ahmad AlMughrabi, Umair Haroon, Ricardo Marques, Petia Radeva",
+      "venue": "arXiv preprint",
+      "year": 2023,
+      "citations": 8,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=F0oIOJQAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=F0oIOJQAAAAJ:Se3iqnhoufwC",
+      "type": "Preprint",
+      "image": "images/papers/prenerf360.jpg",
+      "links": {
+        "arXiv": "https://arxiv.org/abs/2303.12234"
+      }
+    },
+    {
       "id": "F0oIOJQAAAAJ:UeHWp8X0CEIC",
       "title": "Deep Learning Assists Surveillance Experts: Toward Video Data Prioritization",
       "authors": "Tanveer Hussain, Fath U Min Ullah, Samee U. Khan, Amin Ullah, Umair Haroon, Khan Muhammad, Sung Wook Baik, Victor Hugo C. de Albuquerque",
@@ -214,7 +257,7 @@
     {
       "id": "F0oIOJQAAAAJ:2osOgNQ5qMEC",
       "title": "A Study of Human Interaction Recognition based on Dual-Stream Sequence Learning Framework",
-      "authors": "U Haroon",
+      "authors": "Umair Haroon",
       "venue": "Master's thesis, Sejong University",
       "year": 2022,
       "citations": 0,
