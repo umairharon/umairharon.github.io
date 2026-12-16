@@ -50,7 +50,7 @@
       '<a class="title" href="' + esc(main) + '">' + esc(p.title) + "</a>" +
       '<div class="authors">' + authors(p.authors || "") + "</div>" +
       '<div class="venue">' + badge + esc(p.venue || "") + (p.year ? ", " + p.year : "") + "</div>" +
-      (p.note ? '<div class="note">🏆 ' + esc(p.note) + "</div>" : "") +
+      (p.note ? '<div class="note">' + (/place|winner|runner/i.test(p.note) ? "🏆 " : "🎤 ") + esc(p.note) + "</div>" : "") +
       '<div class="links">' + l + "</div></div></div>";
   }
 

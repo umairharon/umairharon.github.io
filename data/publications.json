@@ -68,8 +68,9 @@
         "arXiv": "https://arxiv.org/abs/2505.10205",
         "project": "VolE/",
         "code": "https://github.com/GCVCG/VolE",
-        "dataset": "https://doi.org/10.6084/m9.figshare.31158847"
-      }
+        "FoodKit dataset": "https://doi.org/10.6084/m9.figshare.31158847"
+      },
+      "note": "Posters at ACMCV 2025 and DLBCN 2025"
     },
     {
       "id": "F0oIOJQAAAAJ:8k81kl-MbHgC",
@@ -83,7 +84,8 @@
       "highlight": true,
       "links": {
         "paper": "https://doi.org/10.5220/0014366700004084"
-      }
+      },
+      "note": "Oral presentation at VISAPP 2026"
     },
     {
       "id": "F0oIOJQAAAAJ:5nxA0vEk-isC",
@@ -99,7 +101,8 @@
       "links": {
         "paper": "https://doi.org/10.18178/joig.14.3.454-461",
         "pdf": "https://www.joig.net/2026/JOIG-V14N3-454.pdf"
-      }
+      },
+      "note": "Oral presentation at ICMV 2025"
     },
     {
       "id": "F0oIOJQAAAAJ:LkGwnXOMwfcC",
@@ -113,7 +116,8 @@
       "highlight": true,
       "links": {
         "paper": "https://doi.org/10.1007/978-3-032-04968-1_33"
-      }
+      },
+      "note": "Oral presentation at CAIP 2025"
     },
     {
       "id": "F0oIOJQAAAAJ:roLk4NBRz8UC",
@@ -128,7 +132,8 @@
       "links": {
         "paper": "https://doi.org/10.1007/978-3-031-99565-1_7",
         "arXiv": "https://arxiv.org/abs/2303.12234"
-      }
+      },
+      "note": "Oral presentation at IbPRIA 2025"
     },
     {
       "id": "F0oIOJQAAAAJ:YsMSGLbcyi4C",
@@ -143,7 +148,8 @@
       "links": {
         "paper": "https://doi.org/10.1109/cvprw67362.2025.00049",
         "arXiv": "https://arxiv.org/abs/2506.02895"
-      }
+      },
+      "note": "Poster at the 2nd MetaFood Workshop, CVPR 2025"
     },
     {
       "id": "F0oIOJQAAAAJ:Tyk-4Ss8FVUC",
@@ -156,7 +162,7 @@
       "type": "Preprint",
       "image": "images/papers/voleta.jpg",
       "highlight": true,
-      "note": "1st place, MetaFood CVPR 2024 Challenge",
+      "note": "1st place, MetaFood CVPR 2024 Challenge (oral)",
       "links": {
         "arXiv": "https://arxiv.org/abs/2407.01717"
       }
@@ -174,7 +180,8 @@
       "links": {
         "paper": "https://doi.org/10.3233/faia240440",
         "arXiv": "https://arxiv.org/abs/2406.13515"
-      }
+      },
+      "note": "Oral presentation at CCIA 2024, Barcelona"
     },
     {
       "id": "F0oIOJQAAAAJ:UeHWp8X0CEIC",
